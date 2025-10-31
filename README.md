@@ -44,3 +44,4 @@ To verify the trap logic using Foundry, run the following command (assuming a te
 bash
 forge test --match-contract LiquidityTrap
 
+# HaltFundFlow
